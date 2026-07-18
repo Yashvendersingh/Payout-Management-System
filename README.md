@@ -506,12 +506,4 @@ This project follows:
 
 B.Tech Information Technology
 
-GitHub: https://github.com/<your-username>
 
-LinkedIn: https://linkedin.com/in/<your-profile>
-
----
-
-# License
-
-This project is developed for educational purposes as part of an SDE Internship Assignment.

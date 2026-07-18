@@ -393,6 +393,14 @@ RecoveryService - - - -> User
 
 ---
 
+# API Documentation & Interactive Testing
+
+FastAPI automatically generates a live, interactive Swagger UI where you can view and test all the API endpoints directly in your browser.
+
+👉 **Live Testing Link:** [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
+---
+
 # APIs
 
 ## Sales
